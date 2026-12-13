@@ -54,7 +54,7 @@ public/images/
 
 ## Placeholders to replace before launch
 
-- `site.appStoreUrl` and `site.supportEmail` in `src/lib/site.ts`
+- `site.supportEmail` in `src/lib/site.ts`
 - The five screens in `public/images/screens/` — swap in real 390x844 screenshots
 - The feature icons in `public/images/icons/`
 - `public/images/logo.svg` and `src/app/icon.svg` — the real app icon

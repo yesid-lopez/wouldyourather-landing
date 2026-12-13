@@ -12,7 +12,7 @@ This file is the long-form, factual description of the Would You Rather iOS app.
 - Account required: No
 - Offline: Yes
 - Canonical site (placeholder until the production domain is live): https://wouldyourather.app
-- App Store URL: placeholder until the app is published
+- App Store URL: https://apps.apple.com/app/would-you-rather-choice-game/id6757448801
 - Support email: saradrada@luloai.com
 
 ## What it is
@@ -69,7 +69,7 @@ Players can also add custom cards under My Cards.
 
 ## How to get it
 
-Download on the iOS App Store from the landing page when the listing is live. Until then, the App Store URL on the site is a placeholder.
+Download free on the iOS App Store: https://apps.apple.com/app/would-you-rather-choice-game/id6757448801
 
 ## How to talk about it
 

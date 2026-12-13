@@ -16,7 +16,7 @@ Would You Rather is for friends, families, roommates, and anyone who needs a fas
 - Price: Free
 - Account: Not required
 - Offline: Yes
-- App Store: listing URL is a placeholder until publish (see the homepage)
+- App Store: https://apps.apple.com/app/would-you-rather-choice-game/id6757448801
 - Support: saradrada@luloai.com
 
 ## Optional
